@@ -1,0 +1,21 @@
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.nav-link.active {
+  color: #0d6efd !important; 
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+  padding-bottom: 3px;
+}
+
+.navbar-light .navbar-toggler {
+  border-color: rgba(0,0,0,0.1);
+}
+
+@media (max-width: 576px) {
+  .nav-link {
+    padding: .6rem 1rem;
+  }
+}
